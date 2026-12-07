@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.1.9](https://github.com/RockefellerArchiveCenter/rac_api_client/compare/rac_api_client-v0.1.8...rac_api_client-v0.1.9) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** Scheduled dependency updates ([e9b9f39](https://github.com/RockefellerArchiveCenter/rac_api_client/commit/e9b9f39afaa9cd59d98e0c01f1cbe5f42928a29f))
+* **deps:** Scheduled dependency updates ([e9b9f39](https://github.com/RockefellerArchiveCenter/rac_api_client/commit/e9b9f39afaa9cd59d98e0c01f1cbe5f42928a29f))
+* **deps:** Scheduled dependency updates ([000f643](https://github.com/RockefellerArchiveCenter/rac_api_client/commit/000f6439f66698393feaa8bd1ed91ae71e071e5b))
+* **deps:** Scheduled dependency updates ([000f643](https://github.com/RockefellerArchiveCenter/rac_api_client/commit/000f6439f66698393feaa8bd1ed91ae71e071e5b))
+* **deps:** Scheduled dependency updates ([6336d78](https://github.com/RockefellerArchiveCenter/rac_api_client/commit/6336d78c9b3d8da2bcf10c8fa229553bdadcb4a2))
+* revert pre-commit changes ([54be231](https://github.com/RockefellerArchiveCenter/rac_api_client/commit/54be23132c637b322dfa6f8f450cdfba6392814b))
+
 ## [0.1.8](https://github.com/RockefellerArchiveCenter/rac_api_client/compare/rac_api_client-v0.1.7...rac_api_client-v0.1.8) (2026-11-02)
 
 
